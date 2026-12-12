@@ -137,7 +137,7 @@ export const content: Content = {
       'Gave platform admins per-restaurant feature flags, feature presets, per-user permission overrides on top of role defaults and contract end-date reminders, so the business can sell the product in plans. Every change is recorded in an audit log.',
       'Secured multi-tenant data with PostgreSQL row-level security as a second isolation layer, argon2id, CSRF protection and optional two-step sign-in.',
       'Ran an OWASP ASVS Level 2 review that found and fixed 3 defects, each covered by a test that failed before the fix.',
-      'Opened the menu to outside developers: blocks and templates built with the in-house SDK run in a sandboxed iframe behind a postMessage bridge, and must pass static rules plus Playwright runs on phone and tablet sizes, light and dark, before an admin approves them.',
+      'Built a review path for code from outside developers: blocks and templates made with the in-house SDK run in a sandboxed iframe behind a postMessage bridge, and must pass static rules plus Playwright runs on phone and tablet sizes, light and dark, before an admin approves them.',
       'Wrote operations runbooks for deploy, rollback, restore and secret rotation, and brought open security and product decisions to the owner for sign-off.',
     ],
     numbers: [
@@ -173,7 +173,7 @@ export const content: Content = {
       kind: 'customer',
       tagline: 'On-demand delivery app for customers: offers, store categories and stores, with 5K+ users on Google Play.',
       role: 'Lead the refactor of the customer app.',
-      problem: 'A ~50K-line legacy codebase with 94 tests, used by 5K+ customers, had to move to a new architecture without breaking the features they rely on.',
+      problem: 'A ~50K-line legacy codebase with 94 tests and 5K+ Google Play users had to move to a new architecture without breaking the features they rely on.',
       solution:
         'Leading the move to Clean Architecture with Bloc while growing the test suite from 94 to 1,471 passing tests, so existing features are protected against regressions as the code is rebuilt.',
       metric: { value: '94 → 1,471', label: 'passing tests' },
@@ -293,7 +293,7 @@ export const content: Content = {
         'Designed admin controls that let the business sell MenuTek in plans: feature flags, presets, permission overrides and contract end-date reminders.',
         'Take part in API and Socket.IO contract decisions, and write handbooks that tell the backend team exactly which changes each feature needs.',
         'Wrote runbooks for deploy, rollback, restore and secret rotation, and took open security and product decisions to the owner for sign-off.',
-        'On Talix (5-member Scrum team, 13 sprints), planned sprints in Jira and helped write user stories and acceptance criteria.',
+        'On Talix (5-member Scrum team, 13 sprints), used Jira throughout, planned several sprints and helped write user stories and acceptance criteria.',
       ],
     },
     quality: {
