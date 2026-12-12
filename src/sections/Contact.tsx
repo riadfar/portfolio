@@ -35,7 +35,7 @@ export function Contact({ lens }: { lens: Lens }) {
             intro={`${person.availability}.`}
           />
           {/* CopyEmail renders its address small for the hero; here it is the closing call, so it is set large. */}
-          <div className="mt-10 max-w-full overflow-hidden [&_a]:break-all [&_a]:text-[0.9375rem] [&_a]:text-fg sm:[&_a]:text-2xl">
+          <div className="mt-10 [&_a]:break-all [&_a]:text-[0.9375rem] [&_a]:text-fg sm:[&_a]:text-2xl">
             <CopyEmail email={person.email} />
           </div>
           <ul className="mt-8 flex flex-wrap gap-3">
