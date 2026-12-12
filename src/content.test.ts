@@ -34,6 +34,21 @@ describe('proof strip', () => {
   })
 })
 
+describe('verifiable work first', () => {
+  it('hero headline, lens summaries and proof labels never mention MenuTek', () => {
+    const { headline, byLens } = content.hero
+    const strings = [
+      headline.before + headline.accent + headline.after,
+      ...Object.values(byLens).map((l) => l.summary),
+      ...content.proof.flatMap((p) => [p.value, p.label]),
+    ]
+    for (const s of strings) expect(s).not.toMatch(/menutek/i)
+  })
+  it('MenuTek carries a visible in-development status', () => {
+    expect(content.menutek.status).toBe('In development — not yet released')
+  })
+})
+
 describe('apps', () => {
   it('are in the agreed order', () => {
     expect(content.apps.map((a) => a.id)).toEqual(['albareq', 'albareq-captain', 'wadily-captain', 'wadily'])

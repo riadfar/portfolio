@@ -26,8 +26,8 @@ export default function App() {
       <Header lens={lens} />
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero lens={lens} onLensChange={setLens} />
-        <MenuTek />
         <Apps />
+        <MenuTek />
         <HowIWork lens={lens} />
         <Experience />
         <Projects />

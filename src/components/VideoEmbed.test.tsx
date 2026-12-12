@@ -1,7 +1,6 @@
-import { act, fireEvent, render, screen } from '@testing-library/react'
+import { fireEvent, render, screen } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 import { content } from '../content'
-import { PLAY_DEMO_EVENT } from '../lib/events'
 import { VideoEmbed } from './VideoEmbed'
 
 const { video } = content.menutek
@@ -30,14 +29,6 @@ describe('VideoEmbed', () => {
     expect(frame.tagName).toBe('IFRAME')
     expect(frame.getAttribute('src')).toContain('/preview')
     expect(driveLink()).toHaveAttribute('href', video.view)
-  })
-
-  it('starts on the hero PLAY_DEMO_EVENT', () => {
-    const { container } = render(<VideoEmbed {...props} />)
-    act(() => {
-      window.dispatchEvent(new Event(PLAY_DEMO_EVENT))
-    })
-    expect(container.querySelector('iframe')).not.toBeNull()
   })
 
   it('shows "Loading video…" until the iframe loads', () => {

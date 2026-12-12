@@ -14,6 +14,11 @@ describe('MenuTek', () => {
     expect(screen.getByRole('heading', { level: 2 })).toHaveAttribute('id', 'menutek-title')
   })
 
+  it('shows that it is still in development', () => {
+    render(<MenuTek />)
+    expect(screen.getByText(menutek.status)).toBeInTheDocument()
+  })
+
   it('renders every number value and every still alt text', () => {
     render(<MenuTek />)
     for (const n of menutek.numbers) expect(screen.getByText(n.value)).toBeInTheDocument()

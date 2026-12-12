@@ -1,7 +1,6 @@
-import { Download, Play } from 'lucide-react'
+import { ArrowDown, Download } from 'lucide-react'
 import { m, useReducedMotion } from 'motion/react'
 import { content } from '../content'
-import { PLAY_DEMO_EVENT } from '../lib/events'
 import { LENSES, type Lens } from '../lib/lens'
 import { CopyEmail } from './CopyEmail'
 import { LensToggle } from './LensToggle'
@@ -11,7 +10,7 @@ import { Container } from './ui/Container'
 
 type Props = { lens: Lens; onLensChange: (l: Lens) => void }
 
-const { person, hero, menutek, cvs, proof } = content
+const { person, hero, cvs, proof } = content
 
 export function Hero({ lens, onLensChange }: Props) {
   const reduce = useReducedMotion()
@@ -58,11 +57,10 @@ export function Hero({ lens, onLensChange }: Props) {
           </m.div>
 
           <m.div {...rise(0.16)} className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-4 md:col-span-12">
-            {/* A plain anchor first: it scrolls to the demo without JS; the event asks the demo to start playing. */}
-            <a href="#menutek" onClick={() => window.dispatchEvent(new Event(PLAY_DEMO_EVENT))} className={buttonClass('primary')}>
-              <Play aria-hidden className="size-3.5 fill-current" />
-              Watch the MenuTek demo{' '}
-              <span className="border-l border-current/25 pl-2 font-mono text-xs">{menutek.video.durationLabel}</span>
+            {/* Leads to work a visitor can check on the stores; a plain anchor, no JS. */}
+            <a href="#apps" className={buttonClass('primary')}>
+              See my work
+              <ArrowDown aria-hidden className="size-4" />
             </a>
             <a href={cv.file} download className={buttonClass('secondary')}>
               <Download aria-hidden className="size-4 text-muted" />

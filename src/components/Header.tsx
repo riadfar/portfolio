@@ -7,7 +7,7 @@ import { Button } from './ui/Button'
 import { Container } from './ui/Container'
 
 const NAV = [
-  ['Work', '#menutek'],
+  ['Work', '#apps'],
   ['Experience', '#experience'],
   ['Projects', '#projects'],
   ['About', '#about'],

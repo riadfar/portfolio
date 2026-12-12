@@ -1,6 +1,5 @@
 import { ExternalLink, Play } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
-import { PLAY_DEMO_EVENT } from '../lib/events'
 
 type Props = {
   embedUrl: string
@@ -15,12 +14,6 @@ export function VideoEmbed({ embedUrl, viewUrl, poster, title, durationLabel }: 
   const [active, setActive] = useState(false)
   const [loaded, setLoaded] = useState(false)
   const frameRef = useRef<HTMLIFrameElement>(null)
-
-  useEffect(() => {
-    const play = () => setActive(true)
-    window.addEventListener(PLAY_DEMO_EVENT, play)
-    return () => window.removeEventListener(PLAY_DEMO_EVENT, play)
-  }, [])
 
   // The poster button unmounts on activation, so keyboard users land in the player instead of on <body>.
   useEffect(() => {

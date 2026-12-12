@@ -23,7 +23,11 @@ export function MenuTek() {
     <section id="menutek" aria-labelledby="menutek-title" className="border-t border-line py-20 md:py-28">
       <Container>
         <m.div {...reveal}>
-          <SectionHeader id="menutek-title" kicker="Featured case study" title={menutek.name} />
+          <SectionHeader id="menutek-title" kicker="Current project" title={menutek.name} />
+          <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-line px-3 py-1 font-mono text-xs text-muted">
+            <span aria-hidden="true" className="size-1.5 rounded-full bg-muted" />
+            {menutek.status}
+          </p>
         </m.div>
 
         {/* The demo leads; what it is and who built it sit beside it on wide screens. */}

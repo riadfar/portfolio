@@ -60,6 +60,7 @@ export type Content = {
     name: string
     what: string
     role: string
+    status: string
     org: string
     period: string
     built: string[]
@@ -95,42 +96,43 @@ export const content: Content = {
 
   hero: {
     headline: {
-      before: 'I build software products ',
-      accent: 'end to end',
-      after: ' — from the SRS to the 1,200th passing test.',
+      before: 'I build apps with 15K+ Google Play users — and ',
+      accent: 'the tests',
+      after: ' behind them.',
     },
     byLens: {
       engineering: {
         label: 'Engineering',
         summary:
-          'Sole engineer of MenuTek, a ~45K-line TypeScript platform on React, Fastify and PostgreSQL. On mobile, Flutter delivery apps with 15K+ users, real-time Socket.IO and native Android services.',
+          'I build Flutter apps for two delivery services: a real-time Socket.IO driver app with a REST fallback, and background tracking that survives Xiaomi, Samsung and Huawei battery management. I lead a ~50K-line refactor to Clean Architecture and also work in full-stack TypeScript.',
       },
       product: {
         label: 'Product',
         summary:
-          'I wrote the MenuTek SRS and turned it into an architecture, a phased plan with quality gates and 37 PRs traced to requirement IDs. On the delivery apps I take part in API contract decisions and write handbooks that spell out the backend changes each feature needs.',
+          'On the delivery apps I take part in API and Socket.IO contract decisions and write handbooks that spell out the backend changes each feature needs. On Talix (graduation project, 5-member Scrum team) I planned sprints in Jira and helped write user stories and acceptance criteria.',
       },
       quality: {
         label: 'Quality',
         summary:
-          '3,000+ automated tests written across projects, from Flutter unit and Bloc tests to Playwright end-to-end and visual regression. I ran an OWASP ASVS Level 2 review on MenuTek and 65 black-box test cases on Talix.',
+          'I have written 3,000+ automated tests across projects, from Flutter unit and Bloc tests to Playwright end-to-end. I grew the Al Bareq suite from 94 to 1,471 passing tests during its refactor, and on Talix ran 65 black-box test cases that found 25 defects.',
       },
     },
   },
 
   proof: [
     { value: '15K+', label: 'Google Play users', lens: ['engineering', 'product', 'quality'] },
+    { value: '94 → 1,471', label: 'passing tests in a ~50K-line legacy refactor', lens: ['engineering', 'quality'] },
     { value: '3,000+', label: 'automated tests written', lens: ['engineering', 'quality'] },
     { value: '~30 → ~110', label: 'FPS on heavy screens', lens: ['engineering'] },
-    { value: '~45K', label: 'lines of TypeScript, sole engineer', lens: ['engineering', 'product'] },
     { value: '~82', label: 'SUS usability score, 18 participants', lens: ['product', 'quality'] },
-    { value: '37', label: 'PRs traced to requirement IDs', lens: ['product'] },
+    { value: '13', label: 'sprints in a 5-member Scrum team', lens: ['product'] },
   ],
 
   menutek: {
     name: 'MenuTek',
     what: 'A multi-restaurant digital menu platform: a tablet menu that keeps working offline, a QR phone menu, restaurant and admin dashboards with a live theme editor, and the API behind them.',
-    role: 'Sole engineer, from a self-written SRS to a tested, documented product.',
+    role: 'Sole engineer, from a self-written SRS to the current build.',
+    status: 'In development — not yet released',
     org: 'Rightware L.L.C',
     period: 'Nov 2026 – Present',
     built: [
@@ -492,7 +494,7 @@ export const content: Content = {
   // swe.txt:10–14, po.md:6, qa.md:6.
   about: {
     paragraphs: [
-      'I am a software engineer with 2+ years of building and shipping production software. I am the sole engineer of MenuTek, a multi-restaurant digital menu platform I took from a self-written SRS to a tested, documented product, and I build on-demand delivery apps with 15K+ combined Google Play users.',
+      'I am a software engineer with 2+ years of building and shipping production software. At Rightware I build Flutter delivery apps for customers and drivers, with 15K+ combined Google Play users. I am also the sole engineer of MenuTek, a multi-restaurant digital menu platform that is still in development.',
       'I work at the boundary between mobile, backend and business: I take part in API and Socket.IO design decisions, write handbooks that spell out what the backend needs to change, and bring ideas to product discussions. Tests are part of how I build — 3,000+ written across projects. I work in Scrum teams with Jira and am comfortable working on my own in remote teams.',
     ],
   },

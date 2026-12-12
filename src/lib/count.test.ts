@@ -10,6 +10,7 @@ describe('parseCount', () => {
     expect(parseCount('37')).toEqual({ prefix: '', target: 37, suffix: '', decimals: 0 })
   })
   it('returns null for values with more than one number or none', () => {
+    expect(parseCount('94 → 1,471')).toBeNull()
     expect(parseCount('~30 → ~110 FPS')).toBeNull()
     expect(parseCount('~30 → ~110')).toBeNull()
     expect(parseCount('ASVS L2')).toBeNull()
