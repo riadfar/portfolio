@@ -50,6 +50,9 @@ describe('apps', () => {
     expect(byId['wadily-captain'].diagram).toBe('tracking')
     expect(byId['albareq-captain'].diagram).toBe('socket')
   })
+  it('no app shows more than 4 screenshots', () => {
+    for (const a of content.apps) expect(a.shots.length).toBeLessThanOrEqual(4)
+  })
   it('every shot has real alt text', () => {
     for (const s of content.apps.flatMap((a) => a.shots)) expect(s.alt.length).toBeGreaterThanOrEqual(20)
   })

@@ -117,7 +117,7 @@ export const content: Content = {
   },
 
   proof: [
-    { value: '15K+', label: 'app users', lens: ['engineering', 'product', 'quality'] },
+    { value: '15K+', label: 'Google Play users', lens: ['engineering', 'product', 'quality'] },
     { value: '3,000+', label: 'automated tests written', lens: ['engineering', 'quality'] },
     { value: '~30 → ~110', label: 'FPS on heavy screens', lens: ['engineering'] },
     { value: '~45K', label: 'lines of TypeScript, sole engineer', lens: ['engineering', 'product'] },
@@ -245,11 +245,11 @@ export const content: Content = {
       name: 'Wadily',
       kind: 'customer',
       tagline: 'On-demand delivery app for customers: stores, restaurants and courier services, with 10K+ users on Google Play.',
-      role: 'UI/UX improvements and continuous QA testing on the rebuild.',
+      role: 'Contributor on the rebuild: UI/UX improvements and continuous QA testing.',
       problem: 'A rebuild of an app with 10K+ Google Play users, on its way to a new release.',
       solution: 'Contribute UI/UX improvements to the new app and test it continuously ahead of the release.',
       metric: { value: '10K+', label: 'Google Play users' },
-      stack: ['UI/UX', 'Release QA'],
+      stack: ['Flutter', 'UI/UX', 'Release QA'],
       shots: [
         {
           src: '/img/wadily-home.webp',
@@ -262,10 +262,6 @@ export const content: Content = {
         {
           src: '/img/wadily-orders.webp',
           alt: 'Wadily customer app (Arabic UI): the my-orders screen with filters by order status.',
-        },
-        {
-          src: '/img/wadily-settings.webp',
-          alt: 'Wadily customer app (Arabic UI): the settings screen.',
         },
         {
           src: '/img/wadily-tip.webp',
