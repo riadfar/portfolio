@@ -171,7 +171,7 @@ export const content: Content = {
     kicker: 'Rightware · Mar 2026 – Present',
     title: 'On-demand delivery apps',
     intro:
-      'Four production Flutter apps for two delivery services: the Al Bareq and Wadily customer apps (5K+ and 10K+ Google Play users) and the driver apps their captains use.',
+      'Four Flutter apps for two delivery services: the Al Bareq and Wadily customer apps (5K+ and 10K+ Google Play users) and their two driver (Captain) apps.',
   },
   apps: [
     {

@@ -19,8 +19,8 @@ export function SocketFlow() {
       <title id={`${id}t`}>Al Bareq Captain: order commands over Socket.IO with a REST fallback</title>
       <desc id={`${id}d`}>
         The Captain app sends each order command with an ID over Socket.IO and waits for an ack. If no ack arrives
-        before the timeout it resends the same ID, which the server drops if it is a duplicate, or falls back to REST
-        when the socket is down; on every reconnect it gets a fresh auth token before it resubscribes.
+        before the timeout it resends the same ID, so the command is de-duplicated, or falls back to REST when the
+        socket is down; on every reconnect it gets a fresh auth token before it resubscribes.
       </desc>
       <defs>
         <Arrowhead id={`${id}a`} className="stroke-accent" />
@@ -40,7 +40,7 @@ export function SocketFlow() {
       <Frame y={136} h={112} tag="no ack before the timeout" />
       <Msg y={180} from={APP} to={SRV} label="resend with the same #id" marker={`${id}m`} />
       <text x={SRV - 6} y={198} textAnchor="end" className={`${text} fill-muted`}>
-        server drops a duplicate #id
+        de-duplicated by #id
       </text>
       <Msg y={234} from={APP} to={SRV} label="socket down: REST fallback" marker={`${id}m`} dashed />
 
