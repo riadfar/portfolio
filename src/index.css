@@ -57,3 +57,24 @@ body {
     animation-iteration-count: 1 !important;
   }
 }
+
+/* Anchored sections land below the sticky header (h-14 = 3.5rem). */
+[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+/* 12-column layout grid, used as md:grid-12. */
+@utility grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 2rem;
+}
+
+/* The one background detail: a faint hairline grid that fades out from the top left. */
+@utility bg-hairlines {
+  background-image:
+    linear-gradient(to right, color-mix(in oklch, var(--color-line) 55%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklch, var(--color-line) 55%, transparent) 1px, transparent 1px);
+  background-size: 4rem 4rem;
+  mask-image: radial-gradient(ellipse 70% 60% at 20% 0%, #000 0%, transparent 100%);
+}

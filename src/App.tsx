@@ -1,8 +1,23 @@
+import { domAnimation, LazyMotion } from 'motion/react'
+import { Header } from './components/Header'
+import { Hero } from './components/Hero'
+import { useLens } from './lib/useLens'
+
 export default function App() {
+  const [lens, setLens] = useLens()
   return (
-    <main className="mx-auto max-w-3xl px-6 py-24">
-      <h1 className="text-5xl font-semibold tracking-tight">Riad Al Farhan</h1>
-      <p className="mt-4 text-muted">Software engineer. Portfolio coming together.</p>
-    </main>
+    // strict: components must use the light `m.*`, not `motion.*`, which would pull in every feature.
+    <LazyMotion features={domAnimation} strict>
+      <a
+        href="#main"
+        className="sr-only rounded-md bg-fg px-3 py-2 text-sm font-medium text-bg focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-50"
+      >
+        Skip to content
+      </a>
+      <Header lens={lens} />
+      <main id="main" tabIndex={-1} className="outline-none">
+        <Hero lens={lens} onLensChange={setLens} />
+      </main>
+    </LazyMotion>
   )
 }
