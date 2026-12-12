@@ -96,7 +96,7 @@ export const content: Content = {
 
   hero: {
     headline: {
-      before: 'I build apps with 15K+ Google Play users — and ',
+      before: 'I work on delivery apps with 15K+ Google Play users — and write ',
       accent: 'the tests',
       after: ' behind them.',
     },
@@ -114,7 +114,7 @@ export const content: Content = {
       quality: {
         label: 'Quality',
         summary:
-          'I have written 3,000+ automated tests across projects, from Flutter unit and Bloc tests to Playwright end-to-end. I grew the Al Bareq suite from 94 to 1,471 passing tests during its refactor, and on Talix ran 65 black-box test cases that found 25 defects.',
+          'I have written 3,000+ automated tests across projects, from Flutter unit and Bloc tests to Playwright end-to-end. I have grown the Al Bareq suite from 94 to 1,471 passing tests during its refactor, and on Talix ran 65 black-box test cases that found 25 defects.',
       },
     },
   },
@@ -124,8 +124,8 @@ export const content: Content = {
     { value: '94 → 1,471', label: 'passing tests in a ~50K-line legacy refactor', lens: ['engineering', 'quality'] },
     { value: '3,000+', label: 'automated tests written', lens: ['engineering', 'quality'] },
     { value: '~30 → ~110', label: 'FPS on heavy screens', lens: ['engineering'] },
-    { value: '~82', label: 'SUS usability score, 18 participants', lens: ['product', 'quality'] },
-    { value: '13', label: 'sprints in a 5-member Scrum team', lens: ['product'] },
+    { value: '~82', label: 'SUS usability score on Talix, 18 participants', lens: ['product', 'quality'] },
+    { value: '13', label: 'Scrum sprints on Talix, 5-member team', lens: ['product'] },
   ],
 
   menutek: {
@@ -494,7 +494,7 @@ export const content: Content = {
   // swe.txt:10–14, po.md:6, qa.md:6.
   about: {
     paragraphs: [
-      'I am a software engineer with 2+ years of building and shipping production software. At Rightware I build Flutter delivery apps for customers and drivers, with 15K+ combined Google Play users. I am also the sole engineer of MenuTek, a multi-restaurant digital menu platform that is still in development.',
+      'I am a software engineer with 2+ years of building and shipping production software. At Rightware I work on four Flutter delivery apps for customers and drivers; the two customer apps have 15K+ combined Google Play users. I am also the sole engineer of MenuTek, a multi-restaurant digital menu platform that is still in development.',
       'I work at the boundary between mobile, backend and business: I take part in API and Socket.IO design decisions, write handbooks that spell out what the backend needs to change, and bring ideas to product discussions. Tests are part of how I build — 3,000+ written across projects. I work in Scrum teams with Jira and am comfortable working on my own in remote teams.',
     ],
   },
