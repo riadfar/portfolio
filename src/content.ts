@@ -324,13 +324,13 @@ export const content: Content = {
       role: 'Mobile Engineer (Flutter & Android Native)',
       period: 'Mar 2026 – Present',
       points: [
-        'Sole engineer of MenuTek, a multi-restaurant digital menu platform (Nov 2026 – Present).',
         'Lead the refactor of the Al Bareq customer app (5K+ Google Play users) from a ~50K-line legacy codebase to Clean Architecture with Bloc; tests grew from 94 to 1,471.',
         'Built the Al Bareq Captain driver app from scratch on Socket.IO with a REST fallback, covered by 399 automated tests.',
         'Re-engineered Wadily Captain background tracking to survive OEM battery management on Xiaomi, Samsung and Huawei (332 tests).',
         'Raised frame rates on heavy screens from ~30 to ~110 FPS; built native Android foreground services for new-order alerts.',
         'Contribute UI/UX improvements and continuous QA testing to the Wadily customer app rebuild (10K+ Google Play users).',
         'Take part in API and Socket.IO contract decisions and write technical handbooks for the backend team.',
+        'Sole engineer of MenuTek, a multi-restaurant digital menu platform, in development (Nov 2026 – Present).',
       ],
     },
     {
