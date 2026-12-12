@@ -19,13 +19,13 @@ describe('VideoEmbed', () => {
   it('shows only the poster button before activation, no iframe', () => {
     const { container } = render(<VideoEmbed {...props} />)
     expect(container.querySelector('iframe')).toBeNull()
-    expect(screen.getByRole('button', { name: /Play the MenuTek demo/ })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Play the demo/ })).toBeInTheDocument()
     expect(driveLink()).toHaveAttribute('href', video.view)
   })
 
   it('loads the Drive preview iframe on click and keeps the Drive link', () => {
     render(<VideoEmbed {...props} />)
-    fireEvent.click(screen.getByRole('button', { name: /Play the MenuTek demo/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Play the demo/ }))
     const frame = screen.getByTitle(props.title)
     expect(frame.tagName).toBe('IFRAME')
     expect(frame.getAttribute('src')).toContain('/preview')
@@ -42,7 +42,7 @@ describe('VideoEmbed', () => {
 
   it('shows "Loading video…" until the iframe loads', () => {
     render(<VideoEmbed {...props} />)
-    fireEvent.click(screen.getByRole('button', { name: /Play the MenuTek demo/ }))
+    fireEvent.click(screen.getByRole('button', { name: /Play the demo/ }))
     expect(screen.getByText('Loading video…')).toBeInTheDocument()
     fireEvent.load(screen.getByTitle(props.title))
     expect(screen.queryByText('Loading video…')).toBeNull()

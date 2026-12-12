@@ -60,7 +60,7 @@ export function VideoEmbed({ embedUrl, viewUrl, poster, title, durationLabel }: 
         ) : (
           <button
             type="button"
-            aria-label={`Play the ${title} (${durationLabel})`}
+            aria-label={`Play the demo, ${durationLabel}: ${title}`}
             onClick={() => setActive(true)}
             className="group absolute inset-0 cursor-pointer focus-visible:-outline-offset-4"
           >
