@@ -2,6 +2,7 @@ import { domAnimation, LazyMotion } from 'motion/react'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
 import { useLens } from './lib/useLens'
+import { Apps } from './sections/Apps'
 import { MenuTek } from './sections/MenuTek'
 
 export default function App() {
@@ -19,6 +20,7 @@ export default function App() {
       <main id="main" tabIndex={-1} className="outline-none">
         <Hero lens={lens} onLensChange={setLens} />
         <MenuTek />
+        <Apps />
       </main>
     </LazyMotion>
   )

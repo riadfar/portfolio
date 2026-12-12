@@ -69,6 +69,7 @@ export type Content = {
     video: { view: string; embed: string; durationLabel: string }
     stills: Image[]
   }
+  appsSection: { kicker: string; title: string; intro: string }
   apps: AppCase[]
   howIWork: Record<Lens, { title: string; points: string[] }>
   experience: ExperienceEntry[]
@@ -166,6 +167,12 @@ export const content: Content = {
     ],
   },
 
+  appsSection: {
+    kicker: 'Rightware · Mar 2026 – Present',
+    title: 'On-demand delivery apps',
+    intro:
+      'Four production Flutter apps for two delivery services: the Al Bareq and Wadily customer apps (5K+ and 10K+ Google Play users) and the driver apps their captains use.',
+  },
   apps: [
     {
       id: 'albareq',
