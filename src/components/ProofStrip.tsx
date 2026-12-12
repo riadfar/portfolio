@@ -15,7 +15,7 @@ export function ProofStrip({ items, lens }: Props) {
           <li key={item.label} data-emphasis={on} className="flex flex-col gap-2 bg-bg px-4 py-5">
             <span
               className={`whitespace-nowrap font-mono text-2xl leading-none tabular-nums tracking-tight transition-colors duration-300 md:text-[1.75rem] lg:text-2xl ${
-                on ? 'text-accent' : 'text-fg/45'
+                on ? 'text-accent' : 'text-muted'
               }`}
             >
               <CountUp value={item.value} />

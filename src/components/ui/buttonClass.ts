@@ -7,7 +7,7 @@ const base =
   'disabled:pointer-events-none disabled:opacity-45 aria-disabled:pointer-events-none aria-disabled:opacity-45'
 
 const variants: Record<ButtonVariant, string> = {
-  primary: 'border-transparent bg-accent text-accent-fg hover:bg-accent/88',
+  primary: 'border-transparent bg-accent text-accent-fg hover:bg-accent-hover',
   secondary: 'border-line text-fg hover:border-muted/50 hover:bg-surface',
   ghost: 'border-transparent text-muted hover:bg-surface hover:text-fg',
 }

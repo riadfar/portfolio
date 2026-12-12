@@ -35,7 +35,7 @@ export function LensToggle({ value, onChange }: Props) {
               tabIndex={on ? 0 : -1}
               onClick={() => onChange(l)}
               className={`h-8 rounded-md border px-3 text-sm transition-colors duration-150 ${
-                on ? 'border-line bg-surface text-fg' : 'border-transparent text-muted hover:text-fg'
+                on ? 'border-muted/65 bg-surface font-medium text-fg' : 'border-transparent text-muted hover:text-fg'
               }`}
             >
               {content.hero.byLens[l].label}
