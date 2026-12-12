@@ -75,6 +75,7 @@ export type Content = {
   experience: ExperienceEntry[]
   projects: Project[]
   skills: { group: string; items: string[] }[]
+  about: { paragraphs: string[] }
   education: { degree: string; school: string; detail: string; year: string }
   languages: { name: string; level: string }[]
   cvs: { label: string; file: string; lens: Lens }[]
@@ -487,6 +488,14 @@ export const content: Content = {
       items: ['Git', 'GitHub', 'GitLab', 'Jira', 'Figma', 'Flutter DevTools', 'Linear (basic)', 'ClickUp (basic)'],
     },
   ],
+
+  // swe.txt:10–14, po.md:6, qa.md:6.
+  about: {
+    paragraphs: [
+      'I am a software engineer with 2+ years of building and shipping production software. I am the sole engineer of MenuTek, a multi-restaurant digital menu platform I took from a self-written SRS to a tested, documented product, and I build on-demand delivery apps with 15K+ combined Google Play users.',
+      'I work at the boundary between mobile, backend and business: I take part in API and Socket.IO design decisions, write handbooks that spell out what the backend needs to change, and bring ideas to product discussions. Tests are part of how I build — 3,000+ written across projects. I work in Scrum teams with Jira and am comfortable working on my own in remote teams.',
+    ],
+  },
 
   education: {
     degree: 'B.Sc. in Information Technology Engineering',
