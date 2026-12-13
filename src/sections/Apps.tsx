@@ -3,6 +3,7 @@ import { m, useReducedMotion } from 'motion/react'
 import type { ReactNode } from 'react'
 import { content, type AppCase } from '../content'
 import { PhoneFrame } from '../components/PhoneFrame'
+import { RefactorCaseStudy } from '../components/RefactorCaseStudy'
 import { Container } from '../components/ui/Container'
 import { SectionHeader } from '../components/ui/SectionHeader'
 import { buttonClass } from '../components/ui/buttonClass'
@@ -56,6 +57,7 @@ export function Apps() {
             <Shots app={albareq} fan className="lg:col-span-7 lg:justify-center lg:py-8" />
           </>,
         )}
+        <RefactorCaseStudy />
 
         {/* Driver app: the diagram leads on the left, the story and a flat row of screens on the right. */}
         {article(
@@ -70,7 +72,10 @@ export function Apps() {
               <Availability app={captain} />
               <Shots app={captain} className="mt-10" />
             </div>
-            <Figure className="lg:sticky lg:top-24 lg:col-span-5 lg:row-start-1 lg:self-start" caption="How an order command gets through">
+            <Figure
+              className="lg:sticky lg:top-24 lg:col-span-5 lg:row-start-1 lg:self-start"
+              caption="How an order command gets through"
+            >
               <SocketFlow />
             </Figure>
           </>,
@@ -197,8 +202,13 @@ function Availability({ app }: { app: AppCase }) {
   )
 }
 
-// Fan: the middle phone sits on top, the outer two tilt 3 degrees. Static, wide screens only.
-const FAN = ['lg:-rotate-3 lg:translate-y-6', 'lg:z-10 lg:-mx-10', 'lg:rotate-3 lg:translate-y-6']
+// Fan: the first shot moves to the middle and sits on top, the outer two tilt 3 degrees. Static, wide screens only.
+// `order` keeps the DOM (and the phone scroll row) starting with the first shot.
+const FAN = [
+  'lg:order-2 lg:z-10 lg:-mx-10',
+  'lg:order-1 lg:-rotate-3 lg:translate-y-6',
+  'lg:order-3 lg:rotate-3 lg:translate-y-6',
+]
 
 // Below md the phones scroll sideways inside the row (never the page), with the next one peeking in.
 function Shots({ app, fan = false, className = '' }: { app: AppCase; fan?: boolean; className?: string }) {
@@ -210,7 +220,10 @@ function Shots({ app, fan = false, className = '' }: { app: AppCase; fan?: boole
       className={`flex snap-x snap-mandatory gap-4 overflow-x-auto rounded-[2.25rem] md:snap-none md:overflow-visible ${className}`}
     >
       {app.shots.map((s, i) => (
-        <div key={s.src} className={`w-[200px] shrink-0 snap-start md:w-auto md:min-w-0 md:max-w-[240px] md:flex-1 ${fan ? FAN[i] : ''}`}>
+        <div
+          key={s.src}
+          className={`w-[200px] shrink-0 snap-start md:w-auto md:min-w-0 md:max-w-[240px] md:flex-1 ${fan ? FAN[i] : ''}`}
+        >
           <PhoneFrame src={s.src} alt={s.alt} />
         </div>
       ))}

@@ -54,6 +54,7 @@ export function CvMenu({ lens }: { lens: Lens }) {
             <a
               href={cv.file}
               download
+              data-goatcounter-click={`cv-${cv.lens}`}
               onClick={() => setOpen(false)}
               className="block rounded-md px-3 py-2.5 text-sm text-fg transition-colors hover:bg-surface"
             >

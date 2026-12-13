@@ -35,6 +35,10 @@
     <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body>
+    <!-- Static twin of the React contact form, so Netlify's build detects it (Netlify Forms). -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="name" /><input name="email" /><textarea name="message"></textarea><input name="bot-field" />
+    </form>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

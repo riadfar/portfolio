@@ -72,6 +72,63 @@ body {
   column-gap: 2rem;
 }
 
+/* Hero glow: two blurred accent lights drifting on different clocks, so the pattern never visibly repeats.
+   The reduced-motion rule above freezes them. */
+.hero-glow::before,
+.hero-glow::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(72px);
+  will-change: transform, opacity;
+}
+.hero-glow::before {
+  width: min(44rem, 90vw);
+  height: 30rem;
+  left: -10rem;
+  top: -12rem;
+  background: color-mix(in oklch, var(--color-accent) var(--glow-strength), transparent);
+  animation: glow-a 19s ease-in-out infinite alternate;
+}
+.hero-glow::after {
+  width: min(34rem, 70vw);
+  height: 24rem;
+  left: 45%;
+  top: 4rem;
+  background: color-mix(in oklch, var(--color-accent-hover) calc(var(--glow-strength) * 0.7), transparent);
+  animation: glow-b 27s ease-in-out infinite alternate;
+}
+:root {
+  --glow-strength: 26%;
+}
+:root[data-theme="light"] {
+  --glow-strength: 20%;
+}
+
+@keyframes glow-a {
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.85; }
+  50% { transform: translate3d(18%, 14%, 0) scale(1.15); opacity: 1; }
+  100% { transform: translate3d(6%, 26%, 0) scale(0.95); opacity: 0.75; }
+}
+@keyframes glow-b {
+  0% { transform: translate3d(0, 0, 0) scale(0.9); opacity: 0.6; }
+  50% { transform: translate3d(-22%, 10%, 0) scale(1.1); opacity: 0.95; }
+  100% { transform: translate3d(12%, -8%, 0) scale(1); opacity: 0.7; }
+}
+
+/* Tech orbit rings (Skills). Uses `rotate`, so it never fights a transform. Hover pauses every ring. */
+.orbit-spin {
+  animation: orbit-spin linear infinite;
+}
+.tech-orbit:hover .orbit-spin {
+  animation-play-state: paused;
+}
+@keyframes orbit-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
 /* The one background detail: a faint hairline grid that fades out from the top left. */
 @utility bg-hairlines {
   background-image:

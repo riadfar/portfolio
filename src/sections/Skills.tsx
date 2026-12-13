@@ -1,5 +1,6 @@
 import { m } from 'motion/react'
 import { content } from '../content'
+import { TechOrbit } from '../components/TechOrbit'
 import { Container } from '../components/ui/Container'
 import { SectionHeader } from '../components/ui/SectionHeader'
 import { useReveal } from '../lib/useReveal'
@@ -13,6 +14,7 @@ export function Skills() {
         <m.div {...reveal} className="lg:col-span-4">
           <div className="lg:sticky lg:top-24">
             <SectionHeader id="skills-title" kicker="Skills" title="Tools and practices" />
+            <TechOrbit className="mx-auto mt-10 max-w-[22rem] lg:mx-0 lg:mt-14" />
           </div>
         </m.div>
         <m.div {...reveal} className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:col-span-8">

@@ -39,9 +39,9 @@ export function Projects() {
         {/* The rest: a light three-column list split by hairlines, not cards. */}
         <m.ul {...reveal} className="mt-16 grid border-t border-line md:mt-20 md:grid-cols-3">
           {others.map((p) => (
-            <li key={p.name} className="border-b border-line py-8 md:border-b-0 md:border-l md:px-8 md:first:border-l-0 md:first:pl-0 md:last:pr-0">
+            <li key={p.name} className="group border-b border-line py-8 md:border-b-0 md:border-l md:px-8 md:first:border-l-0 md:first:pl-0 md:last:pr-0">
               <p className={label}>{p.kind}</p>
-              <h3 className="mt-2 text-lg font-medium">{p.name}</h3>
+              <h3 className="mt-2 text-lg font-medium transition-colors duration-200 group-hover:text-accent">{p.name}</h3>
               <p className="mt-3 text-[0.9375rem] leading-relaxed text-muted">{p.summary}</p>
               {p.points && (
                 <ul className="mt-3 grid gap-2 text-sm leading-relaxed text-muted">

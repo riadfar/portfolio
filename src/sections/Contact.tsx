@@ -1,6 +1,7 @@
 import { Download, ExternalLink } from 'lucide-react'
 import { m } from 'motion/react'
 import { content } from '../content'
+import { ContactForm } from '../components/ContactForm'
 import { CopyEmail } from '../components/CopyEmail'
 import { Container } from '../components/ui/Container'
 import { SectionHeader } from '../components/ui/SectionHeader'
@@ -48,6 +49,13 @@ export function Contact({ lens }: { lens: Lens }) {
               </li>
             ))}
           </ul>
+
+          <div className="mt-12 border-t border-line pt-10">
+            <h3 className={label}>Or send a message</h3>
+            <div className="mt-5">
+              <ContactForm email={person.email} />
+            </div>
+          </div>
         </m.div>
 
         <m.div {...reveal} className="lg:col-span-5 lg:pt-10">
@@ -58,6 +66,7 @@ export function Contact({ lens }: { lens: Lens }) {
                 <a
                   href={cv.file}
                   download
+                  data-goatcounter-click={`cv-${cv.lens}`}
                   className="group flex items-center gap-4 rounded-sm py-4 transition-colors hover:bg-surface sm:px-2"
                 >
                   <span className="min-w-0 flex-1">

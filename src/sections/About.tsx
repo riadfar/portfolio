@@ -16,8 +16,8 @@ export function About() {
           <img
             src={person.photo}
             alt="Portrait of Riad Al Farhan"
-            width={800}
-            height={1000}
+            width={480}
+            height={600}
             loading="lazy"
             decoding="async"
             className="block h-auto w-full max-w-sm rounded-md border border-line md:max-w-none"
