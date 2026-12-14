@@ -96,7 +96,7 @@ export const content: Content = {
 
   hero: {
     headline: {
-      before: 'I work on delivery apps with 15K+ Google Play users — and write ',
+      before: 'Delivery apps with 15K+ Google Play users — and ',
       accent: 'the tests',
       after: ' behind them.',
     },
@@ -104,17 +104,17 @@ export const content: Content = {
       engineering: {
         label: 'Engineering',
         summary:
-          'I build Flutter apps for two delivery services: a real-time Socket.IO driver app with a REST fallback, and background tracking that survives Xiaomi, Samsung and Huawei battery management. I lead a ~50K-line refactor to Clean Architecture and also work in full-stack TypeScript.',
+          'I build Flutter apps for two delivery services and lead a ~50K-line refactor to Clean Architecture. I also work in full-stack TypeScript.',
       },
       product: {
         label: 'Product',
         summary:
-          'On the delivery apps I take part in API and Socket.IO contract decisions and write handbooks that spell out the backend changes each feature needs. On Talix (graduation project, 5-member Scrum team) I planned sprints in Jira and helped write user stories and acceptance criteria.',
+          'On the delivery apps I take part in API and Socket.IO contract decisions and write the backend handbooks. On Talix I planned Scrum sprints in Jira.',
       },
       quality: {
         label: 'Quality',
         summary:
-          'I have written 3,000+ automated tests across projects, from Flutter unit and Bloc tests to Playwright end-to-end. I have grown the Al Bareq suite from 94 to 1,471 passing tests during its refactor, and on Talix ran 65 black-box test cases that found 25 defects.',
+          '3,000+ automated tests, from Flutter unit and Bloc tests to Playwright end-to-end, including growing the Al Bareq suite from 94 to 1,471.',
       },
     },
   },
@@ -183,7 +183,8 @@ export const content: Content = {
       kind: 'customer',
       tagline: 'On-demand delivery app for customers: offers, store categories and stores, with 5K+ users on Google Play.',
       role: 'Lead the refactor of the customer app.',
-      problem: 'A ~50K-line legacy codebase with 94 tests and 5K+ Google Play users had to move to a new architecture without breaking the features they rely on.',
+      problem:
+        'A ~50K-line legacy codebase with 94 tests and 5K+ Google Play users had to move to a new architecture without breaking the features they rely on.',
       solution:
         'Leading the move to Clean Architecture with Bloc while growing the test suite from 94 to 1,471 passing tests, so existing features are protected against regressions as the code is rebuilt.',
       metric: { value: '94 → 1,471', label: 'passing tests' },
@@ -337,7 +338,9 @@ export const content: Content = {
       org: 'AYAS',
       role: 'Flutter Developer',
       period: 'May 2025 – Dec 2025',
-      points: ['Delivered 2 production Flutter apps, one for a client and one in-house, and designed the UI for 2 company websites.'],
+      points: [
+        'Delivered 2 production Flutter apps, one for a client and one in-house, and designed the UI for 2 company websites.',
+      ],
     },
     {
       org: 'Point & Misbar',

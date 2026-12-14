@@ -5,6 +5,7 @@ import { content, type AppCase } from '../content'
 import { PhoneFrame } from '../components/PhoneFrame'
 import { RefactorCaseStudy } from '../components/RefactorCaseStudy'
 import { Container } from '../components/ui/Container'
+import { Disclosure } from '../components/ui/Disclosure'
 import { SectionHeader } from '../components/ui/SectionHeader'
 import { buttonClass } from '../components/ui/buttonClass'
 import { SocketFlow } from '../diagrams/SocketFlow'
@@ -50,14 +51,16 @@ export function Apps() {
             <div className="lg:col-span-5">
               <Head app={albareq} lead />
               <Metric app={albareq} />
-              <Details app={albareq} className="mt-8 grid gap-6" />
+              <Role app={albareq} />
               <Stack app={albareq} />
               <Availability app={albareq} />
             </div>
             <Shots app={albareq} fan className="lg:col-span-7 lg:justify-center lg:py-8" />
+            <Disclosure kicker="Case study" title="The problem and how the refactor is done" className="lg:col-span-12">
+              <RefactorCaseStudy problem={albareq.problem} />
+            </Disclosure>
           </>,
         )}
-        <RefactorCaseStudy />
 
         {/* Driver app: the diagram leads on the left, the story and a flat row of screens on the right. */}
         {article(
@@ -67,9 +70,10 @@ export function Apps() {
             <div className="lg:col-span-7 lg:col-start-6 lg:row-start-1">
               <Head app={captain} />
               <Metric app={captain} />
-              <Details app={captain} className="mt-8 grid gap-6 md:grid-cols-3 lg:grid-cols-1" />
+              <Role app={captain} />
               <Stack app={captain} />
               <Availability app={captain} />
+              <More app={captain} className="mt-8" />
               <Shots app={captain} className="mt-10" />
             </div>
             <Figure
@@ -89,9 +93,10 @@ export function Apps() {
             <div className="lg:col-span-7">
               <Head app={wadilyCaptain} />
               <Metric app={wadilyCaptain} />
-              <Details app={wadilyCaptain} className="mt-8 grid gap-6 md:grid-cols-2 md:[&>div:first-child]:col-span-2" />
+              <Role app={wadilyCaptain} />
               <Stack app={wadilyCaptain} />
               <Availability app={wadilyCaptain} />
+              <More app={wadilyCaptain} className="mt-8" />
             </div>
             <div className="mx-auto w-full max-w-[420px] lg:col-span-5">
               <TrackingEngine />
@@ -110,11 +115,12 @@ export function Apps() {
               </div>
               <Metric app={wadily} className="mt-0" />
             </div>
-            <Details app={wadily} className="mt-8 grid gap-6 md:grid-cols-3 md:gap-8" />
+            <Role app={wadily} />
             <div className="flex flex-col gap-x-8 md:flex-row md:items-end md:justify-between">
               <Stack app={wadily} />
               <Availability app={wadily} />
             </div>
+            <More app={wadily} className="mt-8" />
             <Shots app={wadily} className="mt-10 md:justify-between" />
           </>,
         )}
@@ -150,21 +156,32 @@ function Metric({ app, className = 'mt-6' }: { app: AppCase; className?: string 
   )
 }
 
-function Details({ app, className }: { app: AppCase; className: string }) {
+// The role stays on the card; the problem and the fix wait in a dropdown for whoever wants them.
+function Role({ app }: { app: AppCase }) {
+  return (
+    <p className="mt-6 text-[0.9375rem] leading-relaxed">
+      <span className={`${label} mr-2`}>My role</span>
+      {app.role}
+    </p>
+  )
+}
+
+function More({ app, className }: { app: AppCase; className: string }) {
   const rows = [
-    ['My role', app.role],
     ['The problem', app.problem],
     ['How I solved it', app.solution],
   ]
   return (
-    <dl className={className}>
-      {rows.map(([term, text]) => (
-        <div key={term}>
-          <dt className={label}>{term}</dt>
-          <dd className="mt-2 text-[0.9375rem] leading-relaxed">{text}</dd>
-        </div>
-      ))}
-    </dl>
+    <Disclosure kicker="Details" title="The problem and how I solved it" className={className}>
+      <dl className="grid gap-6">
+        {rows.map(([term, text]) => (
+          <div key={term}>
+            <dt className={label}>{term}</dt>
+            <dd className="mt-2 max-w-prose text-[0.9375rem] leading-relaxed">{text}</dd>
+          </div>
+        ))}
+      </dl>
+    </Disclosure>
   )
 }
 

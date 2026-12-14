@@ -40,7 +40,7 @@ export function Hero({ lens, onLensChange }: Props) {
 
             <h1
               id="hero-title"
-              className="mt-6 text-[clamp(2.5rem,5.5vw,4.75rem)] font-medium leading-[1.03] tracking-[-0.035em] text-balance lg:text-[clamp(2.75rem,4vw,3.75rem)]"
+              className="mt-6 text-[clamp(2.125rem,4.5vw,3.75rem)] font-medium leading-[1.03] tracking-[-0.035em] text-balance lg:text-[clamp(2.5rem,3.3vw,3rem)]"
             >
               {hero.headline.before}
               <span className="font-serif text-[1.08em] font-normal italic tracking-[-0.01em]">{hero.headline.accent}</span>
@@ -53,7 +53,7 @@ export function Hero({ lens, onLensChange }: Props) {
                 <p
                   key={l}
                   aria-hidden={l !== lens}
-                  className={`col-start-1 row-start-1 text-base leading-relaxed text-muted sm:text-lg transition-[opacity,visibility] duration-300 ease-out md:text-xl md:leading-relaxed ${
+                  className={`col-start-1 row-start-1 text-base leading-relaxed text-muted sm:text-lg transition-[opacity,visibility] duration-300 ease-out ${
                     l === lens ? 'visible opacity-100' : 'invisible opacity-0'
                   }`}
                 >

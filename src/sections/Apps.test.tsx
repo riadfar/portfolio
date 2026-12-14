@@ -62,4 +62,14 @@ describe('Apps', () => {
     render(<Apps />)
     expect(within(article('Al Bareq Captain')).getByRole('img', { name: /Socket\.IO/ })).toBeInstanceOf(SVGSVGElement)
   })
+  it('keeps the role on each card and the problem and fix in a closed dropdown', () => {
+    render(<Apps />)
+    for (const app of apps) {
+      const el = article(app.name)
+      expect(within(el).getByText(app.role)).toBeInTheDocument()
+      const details = el.querySelector('details')!
+      expect(details).not.toHaveAttribute('open')
+      expect(within(details).getByText(app.problem)).toBeInTheDocument()
+    }
+  })
 })
